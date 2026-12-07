@@ -66,6 +66,13 @@ Download it again whenever new material is added. Once we have covered Git, you 
 
 Follow the [setup guide](setup/README.md). You need the first five items installed before Wednesday 9 December.
 
+## Handing in your work
+
+Everything is handed in through one form: [Software Development submissions form](https://docs.google.com/forms/d/e/1FAIpQLScN2iQ1TaOM7E8mDHjrMa9-jDOg7-_Y55ZfKSDKTYR_sNySZg/viewform)
+
+- **Your first task, before Wednesday 9 December:** create a GitHub account and send your username through the form.
+- **Assignments and the final project:** you will work in your own GitHub repository and hand in each piece of work as a pull request, then send its link through the same form. We will learn how to do this in class.
+
 ## Getting help
 
 - Ask in class, in the chat or out loud.
