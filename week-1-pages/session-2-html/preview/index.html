@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Student Scores Tracker (preview)</title>
+    <!--
+      This page is a preview of where the course is heading.
+      You are not expected to understand the <style> section yet. We cover CSS on Friday.
+      The totals, averages and grades below are typed in by hand for now.
+      From Week 3 the page will work them out itself, and from Week 4 it will save them.
+    -->
+    <style>
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        font-family: Arial, Helvetica, sans-serif;
+        background: #f6f2e8;
+        color: #14213d;
+      }
+      header {
+        background: #14213d;
+        color: #ffffff;
+        padding: 24px 32px;
+      }
+      header h1 { margin: 0; font-size: 28px; }
+      header p { margin: 4px 0 0; color: #d3d9e6; }
+      nav { margin-top: 16px; }
+      nav a {
+        color: #f0b455;
+        margin-right: 20px;
+        text-decoration: none;
+        font-weight: bold;
+      }
+      main {
+        max-width: 960px;
+        margin: 32px auto;
+        padding: 0 24px;
+      }
+      .summary { display: flex; gap: 16px; margin-bottom: 24px; }
+      .summary div {
+        flex: 1;
+        background: #ffffff;
+        border-top: 4px solid #b4571b;
+        padding: 16px 20px;
+      }
+      .summary .number { font-size: 32px; font-weight: bold; }
+      .summary .label { color: #3f4a5e; font-size: 14px; }
+      table {
+        width: 100%;
+        border-collapse: collapse;
+        background: #ffffff;
+      }
+      th, td {
+        padding: 12px 16px;
+        text-align: left;
+        border-bottom: 1px solid #ddd5c2;
+      }
+      th { background: #14213d; color: #ffffff; }
+      td.number, th.number { text-align: right; }
+      .grade {
+        display: inline-block;
+        min-width: 32px;
+        padding: 2px 8px;
+        text-align: center;
+        font-weight: bold;
+        color: #ffffff;
+        background: #2e7d5f;
+      }
+      .grade.c { background: #b4571b; }
+      .grade.f { background: #a3152b; }
+      h2 { margin-top: 40px; }
+      form {
+        background: #ffffff;
+        padding: 20px;
+        display: flex;
+        gap: 16px;
+        align-items: flex-end;
+        flex-wrap: wrap;
+      }
+      label { display: block; font-size: 14px; margin-bottom: 4px; }
+      input { padding: 8px; font-size: 16px; border: 1px solid #b8b0a0; }
+      button {
+        padding: 10px 20px;
+        font-size: 16px;
+        font-weight: bold;
+        color: #ffffff;
+        background: #b4571b;
+        border: none;
+        cursor: pointer;
+      }
+      footer {
+        max-width: 960px;
+        margin: 32px auto;
+        padding: 0 24px;
+        color: #3f4a5e;
+        font-size: 14px;
+      }
+    </style>
+  </head>
+  <body>
+
+    <header>
+      <h1>Student Scores Tracker</h1>
+      <p>Term 1 scores</p>
+      <nav>
+        <a href="#students">Students</a>
+        <a href="#add">Add a score</a>
+      </nav>
+    </header>
+
+    <main>
+
+      <section class="summary">
+        <div>
+          <p class="number">5</p>
+          <p class="label">Students</p>
+        </div>
+        <div>
+          <p class="number">69</p>
+          <p class="label">Class average</p>
+        </div>
+        <div>
+          <p class="number">88</p>
+          <p class="label">Highest average</p>
+        </div>
+      </section>
+
+      <table id="students">
+        <thead>
+          <tr>
+            <th>Student</th>
+            <th class="number">Test 1</th>
+            <th class="number">Test 2</th>
+            <th class="number">Test 3</th>
+            <th class="number">Total</th>
+            <th class="number">Average</th>
+            <th>Grade</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Chanda Mwila</td>
+            <td class="number">72</td>
+            <td class="number">65</td>
+            <td class="number">80</td>
+            <td class="number">217</td>
+            <td class="number">72</td>
+            <td><span class="grade">B</span></td>
+          </tr>
+          <tr>
+            <td>Thandiwe Banda</td>
+            <td class="number">88</td>
+            <td class="number">91</td>
+            <td class="number">84</td>
+            <td class="number">263</td>
+            <td class="number">88</td>
+            <td><span class="grade">A</span></td>
+          </tr>
+          <tr>
+            <td>Mutale Phiri</td>
+            <td class="number">54</td>
+            <td class="number">61</td>
+            <td class="number">58</td>
+            <td class="number">173</td>
+            <td class="number">58</td>
+            <td><span class="grade c">C</span></td>
+          </tr>
+          <tr>
+            <td>Namukolo Sitali</td>
+            <td class="number">79</td>
+            <td class="number">74</td>
+            <td class="number">90</td>
+            <td class="number">243</td>
+            <td class="number">81</td>
+            <td><span class="grade">A</span></td>
+          </tr>
+          <tr>
+            <td>Joseph Tembo</td>
+            <td class="number">45</td>
+            <td class="number">52</td>
+            <td class="number">49</td>
+            <td class="number">146</td>
+            <td class="number">49</td>
+            <td><span class="grade f">F</span></td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h2 id="add">Add a score</h2>
+      <form>
+        <div>
+          <label for="student">Student name</label>
+          <input type="text" id="student" name="student">
+        </div>
+        <div>
+          <label for="assessment">Assessment</label>
+          <input type="text" id="assessment" name="assessment">
+        </div>
+        <div>
+          <label for="score">Score</label>
+          <input type="number" id="score" name="score" min="0" max="100">
+        </div>
+        <button type="submit">Save score</button>
+      </form>
+
+    </main>
+
+    <footer>
+      <p>A preview of the project for the Software Development course, Cavendish University Zambia Remote Work Programme.</p>
+    </footer>
+
+  </body>
+</html>
