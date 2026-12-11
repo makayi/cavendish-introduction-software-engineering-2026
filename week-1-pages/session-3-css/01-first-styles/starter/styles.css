@@ -1,0 +1,8 @@
+/* A rule: the selector, then the declarations between { and } */
+
+h1 {
+  color: darkorange;
+}
+
+/* Add a rule for the paragraphs (p) below this line */
+

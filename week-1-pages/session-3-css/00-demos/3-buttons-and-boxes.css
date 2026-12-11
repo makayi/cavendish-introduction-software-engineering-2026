@@ -1,0 +1,32 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 40px;
+}
+
+/* The first button has no class, so it keeps the browser's own look. */
+
+.dark {
+  background-color: #14110f;
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  font-size: 16px;
+}
+
+.friendly {
+  background-color: seagreen;
+  color: white;
+  border: none;
+  border-radius: 20px;
+  padding: 12px 24px;
+  font-size: 16px;
+}
+
+/* A div with the class "card": a border, space inside, and a fixed width. */
+
+.card {
+  border: 2px solid #14110f;
+  background-color: #f3f8fe;
+  padding: 20px;
+  width: 260px;
+}

@@ -1,0 +1,31 @@
+/* 1. The whole page: add a font, a background colour and some space around the edge.
+      Try: font-family, background-color, margin */
+
+body {
+
+}
+
+/* 2. The main heading: give it a colour and a size */
+
+h1 {
+
+}
+
+/* 3. The smaller headings: give them a colour */
+
+h2 {
+
+}
+
+/* 4. The link: change its colour */
+
+a {
+
+}
+
+/* 5. A class. One paragraph in index.html has class="highlight".
+      Give it a background colour and some padding so it stands out. */
+
+.highlight {
+
+}

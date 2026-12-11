@@ -1,0 +1,58 @@
+/* This stylesheet is used by index.html and add-score.html */
+
+/* 1. The whole page */
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f3f8fe;
+  color: #14110f;
+  margin: 40px;
+}
+
+/* 2. The table */
+
+table {
+  border-collapse: collapse;
+  background-color: white;
+}
+
+/* 2 and 3. Every cell */
+
+th, td {
+  border: 1px solid #14110f;
+  padding: 10px 16px;
+  text-align: left;
+}
+
+/* 4. The heading row */
+
+th {
+  background-color: #14110f;
+  color: white;
+}
+
+/* 5. Low scores */
+
+.low {
+  color: #b00020;
+  font-weight: bold;
+}
+
+/* Exercise 4: the form on add-score.html */
+
+label {
+  font-weight: bold;
+}
+
+input {
+  padding: 8px;
+  font-size: 16px;
+}
+
+button {
+  padding: 10px 20px;
+  font-size: 16px;
+  background-color: #14110f;
+  color: white;
+  border: none;
+}

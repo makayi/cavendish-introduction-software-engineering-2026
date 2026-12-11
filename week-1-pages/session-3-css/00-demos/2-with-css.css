@@ -1,0 +1,12 @@
+/* One rule styles every paragraph on the page. Change it once, and they all change. */
+
+h1 {
+  color: darkblue;
+  font-family: Arial, sans-serif;
+}
+
+p {
+  color: blue;
+  font-family: Arial, sans-serif;
+  font-size: 18px;
+}

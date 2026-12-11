@@ -1,0 +1,34 @@
+/* This stylesheet is used by index.html and add-score.html */
+
+/* 1. The whole page: a font, a background colour and space around the edge */
+
+body {
+
+}
+
+/* 2. The table. This line is done for you: it joins the lines between cells into one. */
+
+table {
+  border-collapse: collapse;
+}
+
+/* 2 and 3. Every cell: draw a line around it (border) and add space inside it (padding) */
+
+th, td {
+
+}
+
+/* 4. The heading row: make it stand out with a background colour and a text colour */
+
+th {
+
+}
+
+/* 5. Low scores. Two cells in index.html have class="low". Show them in red and bold. */
+
+.low {
+
+}
+
+/* Exercise 4: the form on add-score.html. Style label, input and button below this line. */
+

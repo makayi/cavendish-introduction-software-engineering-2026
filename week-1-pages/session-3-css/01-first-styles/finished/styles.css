@@ -1,0 +1,11 @@
+/* A rule: the selector, then the declarations between { and } */
+
+h1 {
+  color: darkblue;
+}
+
+/* A rule for the paragraphs */
+
+p {
+  font-size: 20px;
+}

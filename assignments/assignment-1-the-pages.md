@@ -3,7 +3,7 @@
 | | |
 | --- | --- |
 | **Set** | Wednesday 9 December 2026 |
-| **Due** | Before class on Monday 14 December 2026, 18:00 CAT |
+| **Due** | Before class on Wednesday 16 December 2026, 18:00 CAT |
 | **Weight** | 10% of your final mark |
 | **Technology** | HTML and CSS |
 | **Hand in** | A pull request in your own GitHub repository, with its link sent through the submissions form |
@@ -14,7 +14,7 @@ The pages of the Student Scores Tracker: the screens a teacher would use to see 
 
 The pages do not need to work yet. A button that does nothing is fine. In this assignment you build what the app looks like. In Assignments 3 and 4 you make it work.
 
-You can start Part A after Wednesday's class. Part B and the hand-in steps use what we cover on Friday.
+You can start Part A and Part B now: we covered HTML on Wednesday 9 December and CSS on Friday 11 December. The hand-in steps use Git and GitHub, which we cover in class on Monday 14 December.
 
 ## Part A: The structure (HTML)
 
@@ -51,8 +51,6 @@ Build three pages.
 
 ## Part B: The style (CSS)
 
-We cover CSS on Friday 11 December.
-
 - One file, `styles.css`, linked from all three pages
 - Your own colours and fonts for the page, the headings and the links
 - A styled table: spacing inside the cells, and a heading row that stands out
@@ -63,7 +61,7 @@ It does not need to look like the preview from class. Make it your own.
 
 ## How to hand it in
 
-We practise these steps in Friday's class.
+We practise these steps together in class on Monday 14 December. You do not need to do them before then.
 
 1. Create a private repository on GitHub called `scores-tracker`.
 2. Add your lecturer, `makayi`, as a collaborator.
@@ -87,7 +85,7 @@ In Weeks 1 and 2, use AI as a tutor: ask it to explain, not to write. You must u
 
 ## If you get stuck
 
-- Look at the `finished` folders in `week-1-pages/session-2-html`
-- Use `cheatsheet.md` in the same folder
+- Look at the `finished` folders in `week-1-pages/session-2-html` and `week-1-pages/session-3-css`
+- Use the `cheatsheet.md` in each of those folders
 - Search MDN Web Docs: https://developer.mozilla.org
 - Bring your question to class

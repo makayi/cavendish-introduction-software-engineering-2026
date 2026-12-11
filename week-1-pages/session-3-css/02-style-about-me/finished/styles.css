@@ -1,0 +1,33 @@
+/* 1. The whole page */
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f3f8fe;
+  margin: 40px;
+}
+
+/* 2. The main heading */
+
+h1 {
+  color: darkblue;
+  font-size: 40px;
+}
+
+/* 3. The smaller headings */
+
+h2 {
+  color: #333333;
+}
+
+/* 4. The link */
+
+a {
+  color: darkgreen;
+}
+
+/* 5. A class: the paragraph with class="highlight" */
+
+.highlight {
+  background-color: lightyellow;
+  padding: 12px;
+}
