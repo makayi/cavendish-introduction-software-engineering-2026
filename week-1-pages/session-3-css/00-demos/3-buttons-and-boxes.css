@@ -5,9 +5,24 @@ body {
 
 /* The first button has no class, so it keeps the browser's own look. */
 
+.nav-bar{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 5%;
+  background-color: #111827; /* Dark slate */
+  color: #ffffff;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+} 
+.nav-link{
+  color: white;
+}
+
 .dark {
   background-color: #14110f;
-  color: white;
+  color: greenyellow;
   border: none;
   padding: 12px 24px;
   font-size: 16px;
@@ -25,8 +40,9 @@ body {
 /* A div with the class "card": a border, space inside, and a fixed width. */
 
 .card {
-  border: 2px solid #14110f;
-  background-color: #f3f8fe;
-  padding: 20px;
+  border: 2px dashed #14110f;
+  background-color: #4f79ac;
+  padding-left: 20px;
+  padding-right: 20px;
   width: 260px;
 }
